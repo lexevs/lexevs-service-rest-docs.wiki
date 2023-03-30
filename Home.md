@@ -5,20 +5,23 @@ Repository:https://github.com/lexevs/lexevs-service-rest-docs
 # Install CTS2 API Documentation local PC
 
 Note: Have the following installed 
-node.js v16.11.1 
-npm 8.0.0 
-Redis install is NOT required 
+* node.js v16.11.1 
+* npm 8.0.0 
+* Redis install is NOT required 
+
 
 Clone the repository and cd to it: 
-git clone https://github.com/cts2/lexevs-service-rest-docs  
-cd lexevs-service-rest-docs  
+1. git clone https://github.com/cts2/lexevs-service-rest-docs  
+2. cd lexevs-service-rest-docs  
+
 
 Install the necessary components (based on the package.json file) 
-npm install 
+* npm install 
+
 
 Start the server 2 ways 
-npm start 
-Nohup npm start & 
+* npm start 
+* Nohup npm start & 
 
  
 
